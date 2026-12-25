@@ -4,3 +4,13 @@ __pycache__/
 .env
 screenshots/
 whisper-models/
+git_helps
+# Python Virtual Environment
+
+# Audio files
+*.wav
+
+# System files
+.DS_Store
+.rasa/
+faster-whisper-malayalam/
