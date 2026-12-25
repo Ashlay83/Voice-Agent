@@ -178,17 +178,7 @@ Training code: [`Dataset_training_code.py`](./Dataset_training_code.py)
 - [x] Multilingual STT (Malayalam, Hindi, English)
 - [x] Rasa NLU integration
 - [x] WhatsApp & Email automation
-- [ ] Frontend dashboard (coming soon)
-- [ ] Mobile platform support
-- [ ] More language support (Tamil, Telugu)
 
----
-
-## 👨‍💻 Author
-
-**Mohamad Shahin Nechithadayan**
-B.Tech Computer Science & Engineering
-Cochin University College of Engineering Kuttanad (CUCEK), CUSAT
 
 ---
 
